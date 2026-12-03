@@ -2,7 +2,7 @@
 
 > Wargame Linux jouable directement dans le navigateur. Tu arrives dans le bunker **BUNKER-7** avec le compte le plus bas, `recrue`, et tu dois remonter toute la chaîne de commandement jusqu'à **root**.
 
-**▶️ Jouer :** `https://vbenji23.github.io/bunker-linux-ctf/`
+**▶️ Jouer :** `https://vbenji23.github.io/bunker-linux-ctf/
 
 ![Niveaux](https://img.shields.io/badge/niveaux-6-green) ![Catégorie](https://img.shields.io/badge/catégorie-privesc%20Linux-blue) ![Stack](https://img.shields.io/badge/stack-HTML%2FJS%20sans%20dépendance-lightgrey)
 
